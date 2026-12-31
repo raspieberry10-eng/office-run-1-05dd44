@@ -1,0 +1,120 @@
+{
+  "brand": "ClearMinds ADHD",
+  "tagline": "ADHD support, connected to your clinician",
+  "theme": "indigo",
+  "notice": "",
+  "hero": {
+    "title": "ADHD care that keeps patients and doctors on the same page",
+    "text": "Patients can organize symptom tracking, medication reminders, and cognitive practice while clinicians review progress through a focused dashboard. ClearMinds is designed around careful access controls, privacy-minded workflows, and straightforward appointment requests.",
+    "cta": "Book an appointment"
+  },
+  "highlights": [
+    {
+      "icon": "🧠",
+      "title": "Patient-side structure",
+      "text": "Symptom tracking, medication reminders, and gamified cognition exercises support everyday routines."
+    },
+    {
+      "icon": "🩺",
+      "title": "Clinician visibility",
+      "text": "A tiered clinician dashboard brings patient updates into one organized view for review."
+    },
+    {
+      "icon": "🔐",
+      "title": "Privacy-minded access",
+      "text": "Role-based permissions and separation of patient and clinician functions support careful handling of health information."
+    }
+  ],
+  "services": [
+    {
+      "icon": "📊",
+      "title": "Symptom Tracking",
+      "text": "Patients can record everyday ADHD patterns and bring a clearer picture to conversations with their doctor."
+    },
+    {
+      "icon": "⏰",
+      "title": "Medication Reminders",
+      "text": "Helpful reminders support medication routines without replacing instructions from a prescriber."
+    },
+    {
+      "icon": "🎮",
+      "title": "Cognition Exercises",
+      "text": "Gamified activities give patients an engaging way to practice attention and related skills."
+    },
+    {
+      "icon": "🗂️",
+      "title": "Clinician Dashboard",
+      "text": "Clinicians can review connected patients and organize follow-up around reported progress."
+    },
+    {
+      "icon": "🔗",
+      "title": "EHR Integration Planning",
+      "text": "Clinic teams can connect supported record workflows into a unified care process."
+    },
+    {
+      "icon": "🌍",
+      "title": "Population Health View",
+      "text": "Tiered analytics help clinic leaders review cohort trends and service needs."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Request a visit",
+      "text": "Complete the appointment form with the patient, doctor, date, time, visit reason, and an email for confirmation."
+    },
+    {
+      "title": "Confirmation by email",
+      "text": "The clinic reviews the request and sends confirmation information to the email address provided."
+    },
+    {
+      "title": "Connect and follow up",
+      "text": "After the visit, patients and clinicians can use the available ADHD tools to support ongoing care."
+    }
+  ],
+  "about": {
+    "title": "Built around the patient–clinician relationship",
+    "paragraphs": [
+      "ClearMinds brings patient-friendly ADHD tools and clinician review into one connected experience. The aim is to make routines easier to track and appointments easier to prepare for.",
+      "Our approach emphasizes role-based access, data isolation, audit trails, and careful system design. Clinic teams remain responsible for medical decisions, and the platform does not replace professional diagnosis or treatment."
+    ],
+    "values": [
+      {
+        "icon": "🤝",
+        "title": "Partnership in care",
+        "text": "We design tools that support communication between patients and their doctors."
+      },
+      {
+        "icon": "🛡️",
+        "title": "Privacy by design",
+        "text": "Access controls and isolated data workflows are treated as core product requirements."
+      },
+      {
+        "icon": "🧭",
+        "title": "Practical clarity",
+        "text": "Simple routines and focused views help reduce friction for both patients and clinic teams."
+      }
+    ]
+  },
+  "faq": [
+    {
+      "q": "What can I include in an appointment request?",
+      "a": "The form asks only for Patient, Doctor, Date, Time, Reason for Visit, and an email for confirmation."
+    },
+    {
+      "q": "Will the website confirm my appointment immediately?",
+      "a": "No. The clinic reviews each request and updates its status, with confirmation information sent by email."
+    },
+    {
+      "q": "Can I pay for, change, or cancel an appointment online?",
+      "a": "No. Online payment, changing, and cancelling are not available through this website."
+    },
+    {
+      "q": "Does ClearMinds provide diagnosis or treatment decisions?",
+      "a": "No. ClearMinds provides organizational and tracking tools, while doctors and other qualified clinicians make medical decisions."
+    }
+  ],
+  "contact": {
+    "title": "Request an appointment",
+    "text": "Send your appointment details and email address so the clinic can review your request and respond."
+  }
+}
