@@ -1,0 +1,139 @@
+{
+  "title": "ADHD Care Connect",
+  "link": "Book",
+  "collections": [
+    {
+      "name": "doctors",
+      "label": "Our doctors",
+      "kind": "catalog",
+      "fields": [
+        {
+          "name": "name",
+          "label": "Name",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "specialty",
+          "label": "Specialty",
+          "type": "choice",
+          "required": true,
+          "options": [
+            "Psychiatry",
+            "Neurology",
+            "Family Medicine"
+          ]
+        },
+        {
+          "name": "license",
+          "label": "License Number",
+          "type": "text",
+          "required": true
+        }
+      ],
+      "seed": [
+        {
+          "name": "General Physician",
+          "license": "LIC-001"
+        },
+        {
+          "name": "ADHD Specialist",
+          "license": "LIC-002"
+        },
+        {
+          "name": "Neuro Therapist",
+          "license": "LIC-003"
+        },
+        {
+          "name": "Care Coordinator",
+          "license": "LIC-004"
+        }
+      ]
+    },
+    {
+      "name": "patients",
+      "label": "Patient roster",
+      "kind": "catalog",
+      "fields": [
+        {
+          "name": "name",
+          "label": "Name",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "dob",
+          "label": "Date of Birth",
+          "type": "date",
+          "required": true
+        },
+        {
+          "name": "email",
+          "label": "Email",
+          "type": "email",
+          "required": true
+        }
+      ],
+      "seed": [
+        {
+          "name": "Patient A"
+        },
+        {
+          "name": "Patient B"
+        },
+        {
+          "name": "Patient C"
+        },
+        {
+          "name": "Patient D"
+        }
+      ]
+    },
+    {
+      "name": "appointments",
+      "label": "Book an appointment",
+      "kind": "request",
+      "fields": [
+        {
+          "name": "patient",
+          "label": "Patient",
+          "type": "ref",
+          "required": true,
+          "from": "patients"
+        },
+        {
+          "name": "doctor",
+          "label": "Doctor",
+          "type": "ref",
+          "required": true,
+          "from": "doctors"
+        },
+        {
+          "name": "date",
+          "label": "Date",
+          "type": "date",
+          "required": true
+        },
+        {
+          "name": "time",
+          "label": "Time",
+          "type": "time",
+          "required": true
+        },
+        {
+          "name": "reason",
+          "label": "Reason for Visit",
+          "type": "textarea",
+          "required": false
+        },
+        {
+          "name": "email",
+          "label": "Email (for a confirmation)",
+          "type": "email",
+          "required": false
+        }
+      ],
+      "seed": []
+    }
+  ]
+}
